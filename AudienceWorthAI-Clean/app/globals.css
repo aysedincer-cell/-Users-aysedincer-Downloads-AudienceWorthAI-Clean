@@ -1,0 +1,67 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+  --font-plus-jakarta:
+    "Avenir Next", "Segoe UI", "Helvetica Neue", "Arial Nova", sans-serif;
+  --font-space-grotesk:
+    "SF Pro Display", "Avenir Next", "Segoe UI", "Helvetica Neue", sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  min-height: 100vh;
+  background:
+    radial-gradient(circle at top, rgba(120, 246, 255, 0.18), transparent 28%),
+    radial-gradient(circle at 80% 10%, rgba(255, 155, 113, 0.14), transparent 22%),
+    radial-gradient(circle at 50% 120%, rgba(214, 255, 115, 0.08), transparent 28%),
+    #050816;
+  color: #f7fbff;
+  font-family: var(--font-plus-jakarta), sans-serif;
+}
+
+* {
+  border-color: rgba(255, 255, 255, 0.08);
+}
+
+::selection {
+  background: rgba(120, 246, 255, 0.3);
+  color: white;
+}
+
+.glass-panel {
+  background: linear-gradient(180deg, rgba(21, 27, 53, 0.84), rgba(11, 15, 32, 0.72));
+  backdrop-filter: blur(22px);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  box-shadow: 0 20px 70px rgba(0, 0, 0, 0.35);
+}
+
+.gradient-text {
+  background: linear-gradient(120deg, #ffffff, #78f6ff 42%, #ffb08d 72%, #d6ff73);
+  background-size: 200% auto;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.grid-overlay {
+  background-image:
+    linear-gradient(rgba(255, 255, 255, 0.05) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.05) 1px, transparent 1px);
+  background-size: 44px 44px;
+  mask-image: linear-gradient(to bottom, rgba(255, 255, 255, 0.5), transparent 85%);
+}
+
+.scrollbar-thin::-webkit-scrollbar {
+  width: 8px;
+}
+
+.scrollbar-thin::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.14);
+  border-radius: 999px;
+}
